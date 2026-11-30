@@ -1,0 +1,84 @@
+{
+  "niche": "visa-us",
+  "week": "2026-W49",
+  "days": 7,
+  "jobs": 241,
+  "withSalary": 96,
+  "salaryShare": 40,
+  "currency": "USD",
+  "median": 131250,
+  "p25": 114850,
+  "p75": 160300,
+  "remoteShare": 32,
+  "topCompanies": [
+    [
+      "QUANTUM TECHNOLOGIES LLC",
+      31
+    ],
+    [
+      "TechniPros, LLC",
+      19
+    ],
+    [
+      "Meta Platforms, Inc. (f/k/a Facebook, Inc.)",
+      7
+    ],
+    [
+      "Trebecon LLC",
+      6
+    ],
+    [
+      "Photon",
+      6
+    ]
+  ],
+  "topSkills": [
+    [
+      "ML / AI",
+      43
+    ],
+    [
+      "Java",
+      39
+    ],
+    [
+      "Data",
+      26
+    ],
+    [
+      "Full-stack",
+      23
+    ],
+    [
+      ".NET",
+      14
+    ],
+    [
+      "DevOps",
+      13
+    ]
+  ],
+  "topPaid": [
+    {
+      "title": "Senior Network Engineer - W2 Only",
+      "company": "InvestM Technology LLC",
+      "min": 197600,
+      "max": 228800,
+      "url": "https://www.dice.com/job-detail/3c907e65-6441-4a1b-bdae-02a7a9296a59"
+    },
+    {
+      "title": "Forward Deployed AI Architect",
+      "company": "Highbrow",
+      "min": 187200,
+      "max": 208000,
+      "url": "https://www.dice.com/job-detail/3bf5a83f-ab14-4845-ba4b-bef89e3e67d3"
+    },
+    {
+      "title": "Cloud AI Engineer | AWS, Generative AI, RAG, MCP & Snowflake | Massachusetts | Remote | 12 Months",
+      "company": "Vitosha Inc",
+      "min": 156000,
+      "max": 208000,
+      "url": "https://www.dice.com/job-detail/aa5584e9-b820-4da3-86d6-5de1fe45edd2"
+    }
+  ]
+}
