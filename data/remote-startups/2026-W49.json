@@ -1,0 +1,84 @@
+{
+  "niche": "remote-startups",
+  "week": "2026-W49",
+  "days": 7,
+  "jobs": 19,
+  "withSalary": 19,
+  "salaryShare": 100,
+  "currency": "USD",
+  "median": 162500,
+  "p25": 131500,
+  "p75": 197000,
+  "remoteShare": 100,
+  "topCompanies": [
+    [
+      "Assured",
+      3
+    ],
+    [
+      "NetBox Labs",
+      2
+    ],
+    [
+      "CreatorIQ",
+      1
+    ],
+    [
+      "Cueston",
+      1
+    ],
+    [
+      "YipitData",
+      1
+    ]
+  ],
+  "topSkills": [
+    [
+      "Product",
+      10
+    ],
+    [
+      "DevOps",
+      2
+    ],
+    [
+      "Data",
+      2
+    ],
+    [
+      "ML / AI",
+      1
+    ],
+    [
+      "Frontend",
+      1
+    ],
+    [
+      "Full-stack",
+      1
+    ]
+  ],
+  "topPaid": [
+    {
+      "title": "Staff Product Designer",
+      "company": "Assured",
+      "min": 190000,
+      "max": 280000,
+      "url": "https://wellfound.com/jobs/5137864-staff-product-designer"
+    },
+    {
+      "title": "Staff Product Designer, Claim Services",
+      "company": "Assured",
+      "min": 190000,
+      "max": 280000,
+      "url": "https://wellfound.com/jobs/5137866-staff-product-designer-claim-services"
+    },
+    {
+      "title": "Staff Product Designer, Agentic Experiences",
+      "company": "Assured",
+      "min": 190000,
+      "max": 280000,
+      "url": "https://wellfound.com/jobs/5137865-staff-product-designer-agentic-experiences"
+    }
+  ]
+}
