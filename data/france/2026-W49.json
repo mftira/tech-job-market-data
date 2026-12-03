@@ -1,0 +1,84 @@
+{
+  "niche": "france",
+  "week": "2026-W49",
+  "days": 7,
+  "jobs": 757,
+  "withSalary": 757,
+  "salaryShare": 100,
+  "currency": "EUR",
+  "median": 45000,
+  "p25": 40000,
+  "p75": 52500,
+  "remoteShare": 54,
+  "topCompanies": [
+    [
+      "Klanik",
+      27
+    ],
+    [
+      "Celad",
+      23
+    ],
+    [
+      "Groupe SII",
+      18
+    ],
+    [
+      "Externatic",
+      16
+    ],
+    [
+      "Astek",
+      14
+    ]
+  ],
+  "topSkills": [
+    [
+      "DevOps",
+      138
+    ],
+    [
+      "Data",
+      112
+    ],
+    [
+      "Java",
+      69
+    ],
+    [
+      "Full-stack",
+      54
+    ],
+    [
+      "Angular",
+      32
+    ],
+    [
+      "Cloud",
+      32
+    ]
+  ],
+  "topPaid": [
+    {
+      "title": "Développeur As400 H/F",
+      "company": "e-quadra",
+      "min": 127600,
+      "max": 154000,
+      "url": "https://www.hellowork.com/fr-fr/emplois/85986982.html"
+    },
+    {
+      "title": "Ingénieur IA Générative & Agentique H/F",
+      "company": "Artemys",
+      "min": 149600,
+      "max": 154000,
+      "url": "https://www.hellowork.com/fr-fr/emplois/86137074.html"
+    },
+    {
+      "title": "Analytics Engineer H/F",
+      "company": "Artemys",
+      "min": 121000,
+      "max": 132000,
+      "url": "https://www.hellowork.com/fr-fr/emplois/86047178.html"
+    }
+  ]
+}
