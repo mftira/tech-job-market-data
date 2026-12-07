@@ -1,0 +1,84 @@
+{
+  "niche": "visa-us",
+  "week": "2026-W50",
+  "days": 7,
+  "jobs": 343,
+  "withSalary": 103,
+  "salaryShare": 30,
+  "currency": "USD",
+  "median": 123760,
+  "p25": 109600,
+  "p75": 145600,
+  "remoteShare": 24,
+  "topCompanies": [
+    [
+      "Trebecon LLC",
+      16
+    ],
+    [
+      "TechniPros, LLC",
+      16
+    ],
+    [
+      "Photon",
+      12
+    ],
+    [
+      "VDart, Inc.",
+      11
+    ],
+    [
+      "QUANTUM TECHNOLOGIES LLC",
+      11
+    ]
+  ],
+  "topSkills": [
+    [
+      "Java",
+      57
+    ],
+    [
+      "ML / AI",
+      49
+    ],
+    [
+      "Full-stack",
+      47
+    ],
+    [
+      "Data",
+      39
+    ],
+    [
+      ".NET",
+      36
+    ],
+    [
+      "Python",
+      17
+    ]
+  ],
+  "topPaid": [
+    {
+      "title": "Senior/Staff Embedded Software Engineer",
+      "company": "Calsoft Labs",
+      "min": 208000,
+      "max": 291200,
+      "url": "https://www.dice.com/job-detail/886c5e84-ca43-497b-84ca-327733e4c5f2"
+    },
+    {
+      "title": "Full Stack Java Developer - Web (UTAH residents only)",
+      "company": "Genome International Corp",
+      "min": 176800,
+      "max": 193440,
+      "url": "https://www.dice.com/job-detail/467b553f-f69f-4dfe-bac4-169f6a56a22a"
+    },
+    {
+      "title": "QA Automation Engineer",
+      "company": "QUANTUM TECHNOLOGIES LLC",
+      "min": 166400,
+      "max": 187200,
+      "url": "https://www.dice.com/job-detail/20347912-d807-4258-87ba-cec70d437558"
+    }
+  ]
+}
