@@ -1,0 +1,84 @@
+{
+  "niche": "swiss-it",
+  "week": "2026-W50",
+  "days": 7,
+  "jobs": 254,
+  "withSalary": 164,
+  "salaryShare": 65,
+  "currency": "CHF",
+  "median": 100000,
+  "p25": 95000,
+  "p75": 110058.5,
+  "remoteShare": 0,
+  "topCompanies": [
+    [
+      "Rocken®",
+      72
+    ],
+    [
+      "yellowshark",
+      13
+    ],
+    [
+      "Experis",
+      6
+    ],
+    [
+      "ITech Consult AG",
+      5
+    ],
+    [
+      "VAT Vakuumventile AG",
+      5
+    ]
+  ],
+  "topSkills": [
+    [
+      "Cloud",
+      18
+    ],
+    [
+      "Data",
+      18
+    ],
+    [
+      "DevOps",
+      11
+    ],
+    [
+      "Security",
+      11
+    ],
+    [
+      "Java",
+      11
+    ],
+    [
+      "Full-stack",
+      7
+    ]
+  ],
+  "topPaid": [
+    {
+      "title": "Solution Engineer Application Manager POS",
+      "company": "Denner AG",
+      "min": 121125,
+      "max": 161125,
+      "url": "https://www.jobs.ch/en/vacancies/detail/2905e696-16cf-4090-9cb7-d4b47e0cf4a8/"
+    },
+    {
+      "title": "AI & Data Solutions Engineer (m/w/d)",
+      "company": "Vision-Inside AG",
+      "min": 121125,
+      "max": 161125,
+      "url": "https://www.jobs.ch/en/vacancies/detail/b6a769a9-4b32-49fb-968d-a263c12ca985/"
+    },
+    {
+      "title": "Lead IT Architect (m/w/d)",
+      "company": "ITech Consult AG",
+      "min": 116643,
+      "max": 156643,
+      "url": "https://www.jobs.ch/en/vacancies/detail/2da119c5-6527-4449-a6aa-91ce85ba226c/"
+    }
+  ]
+}
