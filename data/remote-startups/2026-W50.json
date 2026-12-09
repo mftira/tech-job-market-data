@@ -1,0 +1,84 @@
+{
+  "niche": "remote-startups",
+  "week": "2026-W50",
+  "days": 7,
+  "jobs": 31,
+  "withSalary": 31,
+  "salaryShare": 100,
+  "currency": "USD",
+  "median": 167500,
+  "p25": 132500,
+  "p75": 187500,
+  "remoteShare": 100,
+  "topCompanies": [
+    [
+      "Zoo",
+      5
+    ],
+    [
+      "SkillBench",
+      3
+    ],
+    [
+      "Taskade",
+      2
+    ],
+    [
+      "FIXD",
+      2
+    ],
+    [
+      "ICF International",
+      1
+    ]
+  ],
+  "topSkills": [
+    [
+      "Product",
+      6
+    ],
+    [
+      "Data",
+      3
+    ],
+    [
+      "Full-stack",
+      3
+    ],
+    [
+      "Frontend",
+      3
+    ],
+    [
+      "ML / AI",
+      3
+    ],
+    [
+      "DevOps",
+      1
+    ]
+  ],
+  "topPaid": [
+    {
+      "title": "AI Platform Product Manager",
+      "company": "Workiva",
+      "min": 163000,
+      "max": 290000,
+      "url": "https://wellfound.com/jobs/5181029-ai-platform-product-manager"
+    },
+    {
+      "title": "Tech Lead Manager",
+      "company": "Check",
+      "min": 228000,
+      "max": 264000,
+      "url": "https://wellfound.com/jobs/4311280-tech-lead-manager"
+    },
+    {
+      "title": "Principal Engineer",
+      "company": "SkillBench",
+      "min": 200000,
+      "max": 250000,
+      "url": "https://wellfound.com/jobs/5208804-principal-engineer"
+    }
+  ]
+}
