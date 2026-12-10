@@ -1,0 +1,84 @@
+{
+  "niche": "france",
+  "week": "2026-W50",
+  "days": 7,
+  "jobs": 499,
+  "withSalary": 499,
+  "salaryShare": 100,
+  "currency": "EUR",
+  "median": 45000,
+  "p25": 40000,
+  "p75": 52500,
+  "remoteShare": 49,
+  "topCompanies": [
+    [
+      "Externatic",
+      23
+    ],
+    [
+      "Michael Page",
+      17
+    ],
+    [
+      "Groupe SII",
+      14
+    ],
+    [
+      "Klanik",
+      13
+    ],
+    [
+      "aivancity",
+      11
+    ]
+  ],
+  "topSkills": [
+    [
+      "Data",
+      77
+    ],
+    [
+      "DevOps",
+      57
+    ],
+    [
+      "Java",
+      44
+    ],
+    [
+      "Full-stack",
+      43
+    ],
+    [
+      ".NET",
+      27
+    ],
+    [
+      "Angular",
+      22
+    ]
+  ],
+  "topPaid": [
+    {
+      "title": "Tech Lead Front-End React.Js - Next.Js Expert - E-Commerce H/F",
+      "company": "Metaline",
+      "min": 114400,
+      "max": 147400,
+      "url": "https://www.hellowork.com/fr-fr/emplois/86295329.html"
+    },
+    {
+      "title": "Data Steward - Data Engineer Gcp - Gouvernance & Qualité des Données H/F",
+      "company": "Sapiens Consulting",
+      "min": 99000,
+      "max": 121000,
+      "url": "https://www.hellowork.com/fr-fr/emplois/86282987.html"
+    },
+    {
+      "title": "Tech Lead Front-End React.Js - Next.Js H/F",
+      "company": "Maestria",
+      "min": 121000,
+      "max": 121000,
+      "url": "https://www.hellowork.com/fr-fr/emplois/86288381.html"
+    }
+  ]
+}
