@@ -1,0 +1,84 @@
+{
+  "niche": "visa-us",
+  "week": "2026-W51",
+  "days": 7,
+  "jobs": 323,
+  "withSalary": 91,
+  "salaryShare": 28,
+  "currency": "USD",
+  "median": 124800,
+  "p25": 110000,
+  "p75": 145600,
+  "remoteShare": 31,
+  "topCompanies": [
+    [
+      "TechniPros, LLC",
+      26
+    ],
+    [
+      "QUANTUM TECHNOLOGIES LLC",
+      21
+    ],
+    [
+      "Meta Platforms, Inc. (f/k/a Facebook, Inc.)",
+      10
+    ],
+    [
+      "Hexaware Technologies, Inc",
+      8
+    ],
+    [
+      "Sun-IT Solutions",
+      7
+    ]
+  ],
+  "topSkills": [
+    [
+      "Data",
+      59
+    ],
+    [
+      "Full-stack",
+      46
+    ],
+    [
+      "Java",
+      44
+    ],
+    [
+      "ML / AI",
+      42
+    ],
+    [
+      ".NET",
+      32
+    ],
+    [
+      "DevOps",
+      16
+    ]
+  ],
+  "topPaid": [
+    {
+      "title": "Lead Master Data Management Engineer",
+      "company": "Hexacorp",
+      "min": 249600,
+      "max": 249600,
+      "url": "https://www.dice.com/job-detail/dbd5ba28-f83b-412a-a076-2a2e39688f38"
+    },
+    {
+      "title": "Azure Data Engineer",
+      "company": "Comtech Global",
+      "min": 187200,
+      "max": 197600,
+      "url": "https://www.dice.com/job-detail/f7bea372-c432-4469-8e6d-2d1447c0646c"
+    },
+    {
+      "title": "Physical Design Engineer",
+      "company": "IPS Group USA Inc",
+      "min": 160000,
+      "max": 190000,
+      "url": "https://www.dice.com/job-detail/2c65f853-ed02-4975-ae86-5519a385d8ff"
+    }
+  ]
+}
