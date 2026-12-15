@@ -1,0 +1,84 @@
+{
+  "niche": "swiss-it",
+  "week": "2026-W51",
+  "days": 7,
+  "jobs": 263,
+  "withSalary": 145,
+  "salaryShare": 55,
+  "currency": "CHF",
+  "median": 100000,
+  "p25": 94000,
+  "p75": 108500,
+  "remoteShare": 0,
+  "topCompanies": [
+    [
+      "Rocken®",
+      99
+    ],
+    [
+      "Consult & Pepper AG",
+      8
+    ],
+    [
+      "yellowshark",
+      7
+    ],
+    [
+      "ti&m AG",
+      7
+    ],
+    [
+      "Swisslinx AG",
+      6
+    ]
+  ],
+  "topSkills": [
+    [
+      "Cloud",
+      29
+    ],
+    [
+      "Java",
+      20
+    ],
+    [
+      "DevOps",
+      18
+    ],
+    [
+      "Security",
+      18
+    ],
+    [
+      ".NET",
+      13
+    ],
+    [
+      "Full-stack",
+      12
+    ]
+  ],
+  "topPaid": [
+    {
+      "title": "Spezialist/in Datenstrukturen IFC - IFC Data & Automation Engineer (60-100%)",
+      "company": "Penzel Valier AG",
+      "min": 132250,
+      "max": 172250,
+      "url": "https://www.jobs.ch/en/vacancies/detail/a4abb20e-4f96-49b7-af30-69de2d55cf34/"
+    },
+    {
+      "title": "SAP Platform lead",
+      "company": "Starrag Vuadens SA",
+      "min": 128000,
+      "max": 168000,
+      "url": "https://www.jobup.ch/en/jobs/detail/2cb0ad58-0554-4fea-ae9e-f7a19a76d4fa/"
+    },
+    {
+      "title": "Leiter IT-Infrastruktur & Services oder IT-Security (m/w/d)",
+      "company": "Bucher Leichtbau AG",
+      "min": 126500,
+      "max": 166500,
+      "url": "https://www.jobs.ch/en/vacancies/detail/a12c38a9-8938-4666-805b-fc9c6dec1ce0/"
+    }
+  ]
+}
