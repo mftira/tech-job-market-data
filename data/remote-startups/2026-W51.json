@@ -1,0 +1,84 @@
+{
+  "niche": "remote-startups",
+  "week": "2026-W51",
+  "days": 7,
+  "jobs": 32,
+  "withSalary": 32,
+  "salaryShare": 100,
+  "currency": "USD",
+  "median": 169500,
+  "p25": 150000,
+  "p75": 205125,
+  "remoteShare": 100,
+  "topCompanies": [
+    [
+      "Rula",
+      5
+    ],
+    [
+      "HYPR",
+      2
+    ],
+    [
+      "Vertex",
+      2
+    ],
+    [
+      "Qualys",
+      1
+    ],
+    [
+      "Capgemini",
+      1
+    ]
+  ],
+  "topSkills": [
+    [
+      "Product",
+      10
+    ],
+    [
+      "Backend",
+      4
+    ],
+    [
+      "Data",
+      3
+    ],
+    [
+      "Full-stack",
+      1
+    ],
+    [
+      "iOS",
+      1
+    ],
+    [
+      "ML / AI",
+      1
+    ]
+  ],
+  "topPaid": [
+    {
+      "title": "Senior Machine Learning Engineer, Ads - Quora (Remote)",
+      "company": "Quora",
+      "min": 190000,
+      "max": 275000,
+      "url": "https://wellfound.com/jobs/4698050-senior-machine-learning-engineer-ads-quora-remote"
+    },
+    {
+      "title": "Staff Product Manager, Employer",
+      "company": "Rula",
+      "min": 218000,
+      "max": 273000,
+      "url": "https://wellfound.com/jobs/5245552-staff-product-manager-employer"
+    },
+    {
+      "title": "Senior Data Scientist, Consumer",
+      "company": "Reddit",
+      "min": 190000,
+      "max": 267000,
+      "url": "https://wellfound.com/jobs/3510700-senior-data-scientist-consumer"
+    }
+  ]
+}
