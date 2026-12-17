@@ -1,0 +1,84 @@
+{
+  "niche": "france",
+  "week": "2026-W51",
+  "days": 7,
+  "jobs": 541,
+  "withSalary": 541,
+  "salaryShare": 100,
+  "currency": "EUR",
+  "median": 44000,
+  "p25": 38500,
+  "p75": 52500,
+  "remoteShare": 51,
+  "topCompanies": [
+    [
+      "Externatic",
+      26
+    ],
+    [
+      "Extia",
+      20
+    ],
+    [
+      "Celad",
+      15
+    ],
+    [
+      "Silkhom",
+      15
+    ],
+    [
+      "Klanik",
+      12
+    ]
+  ],
+  "topSkills": [
+    [
+      "Data",
+      78
+    ],
+    [
+      "DevOps",
+      76
+    ],
+    [
+      "Java",
+      59
+    ],
+    [
+      "Full-stack",
+      53
+    ],
+    [
+      ".NET",
+      34
+    ],
+    [
+      "Angular",
+      22
+    ]
+  ],
+  "topPaid": [
+    {
+      "title": "SAP Developer - S - 4Hana Public Cloud M - W - D H/F",
+      "company": "Ekkiden",
+      "min": 166400,
+      "max": 208000,
+      "url": "https://www.hellowork.com/fr-fr/emplois/86518715.html"
+    },
+    {
+      "title": "Data Analyst Senior Freelance H/F",
+      "company": "WheelOfWork",
+      "min": 159500,
+      "max": 159500,
+      "url": "https://www.hellowork.com/fr-fr/emplois/86562397.html"
+    },
+    {
+      "title": "Business Analyst Data H/F",
+      "company": "WheelOfWork",
+      "min": 149600,
+      "max": 149600,
+      "url": "https://www.hellowork.com/fr-fr/emplois/86564280.html"
+    }
+  ]
+}
