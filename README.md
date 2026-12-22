@@ -9,7 +9,7 @@ Each week adds one JSON file per market in [`data/`](data/) (job count, salary c
 |---|---|---|---|---|---|---|
 | US Tech Jobs with Visa Sponsorship | 2026-W52 | 262 | 28% | $125k | [Telegram](https://t.me/techpayradar_visa) | [Dice Jobs Scraper](https://apify.com/mftira/dice-jobs-scraper?utm_source=jobradar&utm_medium=github) |
 | Remote Startup Jobs with Salary | 2026-W51 | 32 | 100% | $170k | [Telegram](https://t.me/techpayradar_remote) | [Wellfound Jobs Scraper](https://apify.com/mftira/wellfound-jobs-scraper?utm_source=jobradar&utm_medium=github) |
-| Swiss IT Jobs with Salary | 2026-W51 | 263 | 55% | CHF 100k | [Telegram](https://t.me/techpayradar_swiss) | [Swiss Jobs Scraper (jobs.ch + jobup.ch)](https://apify.com/mftira/swiss-jobs-scraper?utm_source=jobradar&utm_medium=github) |
+| Swiss IT Jobs with Salary | 2026-W52 | 264 | 55% | CHF 100k | [Telegram](https://t.me/techpayradar_swiss) | [Swiss Jobs Scraper (jobs.ch + jobup.ch)](https://apify.com/mftira/swiss-jobs-scraper?utm_source=jobradar&utm_medium=github) |
 | Emplois tech en France avec salaire | 2026-W51 | 541 | 100% | €44k | [Telegram](https://t.me/techpayradar_france) | [HelloWork Jobs Scraper](https://apify.com/mftira/hellowork-jobs-scraper?utm_source=jobradar&utm_medium=github) |
 | Tech Jobs in Germany with Salary | 2026-W48 | 118 | 100% | €60k | [Telegram](https://t.me/techpayradar_germany) | [StepStone Jobs Scraper](https://apify.com/mftira/stepstone-jobs-scraper?utm_source=jobradar&utm_medium=github) |
 
@@ -20,7 +20,7 @@ Each week adds one JSON file per market in [`data/`](data/) (job count, salary c
 ![Remote Startup Jobs with Salary](images/remote-startups-2026-W51.png)
 
 ### Swiss IT Jobs with Salary
-![Swiss IT Jobs with Salary](images/swiss-it-2026-W51.png)
+![Swiss IT Jobs with Salary](images/swiss-it-2026-W52.png)
 
 ### Emplois tech en France avec salaire
 ![Emplois tech en France avec salaire](images/france-2026-W51.png)

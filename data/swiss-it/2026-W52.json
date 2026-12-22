@@ -1,0 +1,84 @@
+{
+  "niche": "swiss-it",
+  "week": "2026-W52",
+  "days": 7,
+  "jobs": 264,
+  "withSalary": 146,
+  "salaryShare": 55,
+  "currency": "CHF",
+  "median": 100000,
+  "p25": 93708.5,
+  "p75": 107500,
+  "remoteShare": 0,
+  "topCompanies": [
+    [
+      "Rocken®",
+      41
+    ],
+    [
+      "yellowshark",
+      10
+    ],
+    [
+      "ITech Consult AG",
+      7
+    ],
+    [
+      "RUAG AG",
+      7
+    ],
+    [
+      "IQ Plus AG",
+      5
+    ]
+  ],
+  "topSkills": [
+    [
+      "Cloud",
+      24
+    ],
+    [
+      "DevOps",
+      20
+    ],
+    [
+      "Data",
+      18
+    ],
+    [
+      "Security",
+      13
+    ],
+    [
+      "ML / AI",
+      11
+    ],
+    [
+      "Azure",
+      11
+    ]
+  ],
+  "topPaid": [
+    {
+      "title": "Plattformarchitekt ServiceNow (w/m/d)",
+      "company": "Bison Schweiz AG",
+      "min": 130000,
+      "max": 170000,
+      "url": "https://www.jobs.ch/en/vacancies/detail/04065a78-1f51-433b-ae1d-c7e88ebe8b9e/"
+    },
+    {
+      "title": "Senior Manager – Data Architect – Artificial Intelligence & Data",
+      "company": "Deloitte AG",
+      "min": 125000,
+      "max": 165000,
+      "url": "https://www.jobup.ch/en/jobs/detail/1b29ad39-28e2-412a-81e3-d1469014bb25/"
+    },
+    {
+      "title": "IT Solutions Architect Senior Expert",
+      "company": "Viseca Payment Services AG",
+      "min": 121125,
+      "max": 161125,
+      "url": "https://www.jobs.ch/en/vacancies/detail/8f01b9d1-0e13-45e7-bab2-7b9784f390f0/"
+    }
+  ]
+}
