@@ -1,0 +1,84 @@
+{
+  "niche": "remote-startups",
+  "week": "2026-W52",
+  "days": 7,
+  "jobs": 19,
+  "withSalary": 19,
+  "salaryShare": 100,
+  "currency": "USD",
+  "median": 147500,
+  "p25": 125000,
+  "p75": 176250,
+  "remoteShare": 100,
+  "topCompanies": [
+    [
+      "Scan.com",
+      1
+    ],
+    [
+      "Presidio",
+      1
+    ],
+    [
+      "Loxala",
+      1
+    ],
+    [
+      "NumeralHQ",
+      1
+    ],
+    [
+      "Bitwarden",
+      1
+    ]
+  ],
+  "topSkills": [
+    [
+      "Product",
+      6
+    ],
+    [
+      "Backend",
+      2
+    ],
+    [
+      "Data",
+      2
+    ],
+    [
+      "DevOps",
+      1
+    ],
+    [
+      "Full-stack",
+      1
+    ],
+    [
+      "ML / AI",
+      1
+    ]
+  ],
+  "topPaid": [
+    {
+      "title": "Principal Product Manager",
+      "company": "Microsoft",
+      "min": 188000,
+      "max": 304000,
+      "url": "https://wellfound.com/jobs/5360040-principal-product-manager"
+    },
+    {
+      "title": "Software Engineer, Infrastructure",
+      "company": "NumeralHQ",
+      "min": 180000,
+      "max": 300000,
+      "url": "https://wellfound.com/jobs/3413523-software-engineer-infrastructure"
+    },
+    {
+      "title": "Full-Stack Engineer, Data Platform",
+      "company": "Navaday",
+      "min": 150000,
+      "max": 230000,
+      "url": "https://wellfound.com/jobs/5317742-full-stack-engineer-data-platform"
+    }
+  ]
+}
