@@ -1,0 +1,84 @@
+{
+  "niche": "france",
+  "week": "2026-W52",
+  "days": 7,
+  "jobs": 492,
+  "withSalary": 492,
+  "salaryShare": 100,
+  "currency": "EUR",
+  "median": 44500,
+  "p25": 40000,
+  "p75": 50000,
+  "remoteShare": 54,
+  "topCompanies": [
+    [
+      "Groupe SII",
+      33
+    ],
+    [
+      "Klanik",
+      23
+    ],
+    [
+      "Externatic",
+      21
+    ],
+    [
+      "HOUSE OF ABY",
+      9
+    ],
+    [
+      "asap.work",
+      8
+    ]
+  ],
+  "topSkills": [
+    [
+      "DevOps",
+      94
+    ],
+    [
+      "Data",
+      84
+    ],
+    [
+      "Java",
+      52
+    ],
+    [
+      "Full-stack",
+      35
+    ],
+    [
+      ".NET",
+      22
+    ],
+    [
+      "Angular",
+      21
+    ]
+  ],
+  "topPaid": [
+    {
+      "title": "Freelance Uniquement - Tech Lead MLOps Banque - Uniquement à Partir de 6 Années d'Expérience H/F",
+      "company": "Consensy-labs",
+      "min": 110000,
+      "max": 165000,
+      "url": "https://www.hellowork.com/fr-fr/emplois/85605615.html"
+    },
+    {
+      "title": "Ingénieur DevOps - Platform Engineer - Openshift Gitlab CI - CD & Devsecops H/F",
+      "company": "TOHTEM",
+      "min": 110000,
+      "max": 132000,
+      "url": "https://www.hellowork.com/fr-fr/emplois/86638725.html"
+    },
+    {
+      "title": "Développeur Python Senior - IA Agentique - Langchain & Google Adk H/F",
+      "company": "Celad",
+      "min": 110000,
+      "max": 132000,
+      "url": "https://www.hellowork.com/fr-fr/emplois/86688739.html"
+    }
+  ]
+}
