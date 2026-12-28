@@ -1,0 +1,84 @@
+{
+  "niche": "visa-us",
+  "week": "2026-W53",
+  "days": 7,
+  "jobs": 194,
+  "withSalary": 33,
+  "salaryShare": 17,
+  "currency": "USD",
+  "median": 114400,
+  "p25": 98800,
+  "p75": 138320,
+  "remoteShare": 34,
+  "topCompanies": [
+    [
+      "TechniPros, LLC",
+      22
+    ],
+    [
+      "Meta Platforms, Inc. (f/k/a Facebook, Inc.)",
+      12
+    ],
+    [
+      "Innominds Software",
+      8
+    ],
+    [
+      "Bits & Bytes Technology Solutions",
+      5
+    ],
+    [
+      "SDH Systems",
+      4
+    ]
+  ],
+  "topSkills": [
+    [
+      "Java",
+      25
+    ],
+    [
+      "ML / AI",
+      23
+    ],
+    [
+      ".NET",
+      22
+    ],
+    [
+      "Data",
+      19
+    ],
+    [
+      "Full-stack",
+      17
+    ],
+    [
+      "DevOps",
+      13
+    ]
+  ],
+  "topPaid": [
+    {
+      "title": "Senior Python Developer  AI & Cloud",
+      "company": "QUANTUM TECHNOLOGIES LLC",
+      "min": 166400,
+      "max": 187200,
+      "url": "https://www.dice.com/job-detail/0b0e6bca-8d45-4c80-a710-bcbf71665fea"
+    },
+    {
+      "title": "Senior DevOps Engineer – Terraform",
+      "company": "QUANTUM TECHNOLOGIES LLC",
+      "min": 166400,
+      "max": 187200,
+      "url": "https://www.dice.com/job-detail/1411c7b2-8511-413f-92e2-4847f4949d67"
+    },
+    {
+      "title": "Principal/Lead Full Stack Engineer",
+      "company": "SeaGlass IT",
+      "min": 156000,
+      "max": 166400,
+      "url": "https://www.dice.com/job-detail/63e84fbd-f258-4cfc-99bb-77104e2d25c6"
+    }
+  ]
+}
