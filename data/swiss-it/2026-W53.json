@@ -1,0 +1,84 @@
+{
+  "niche": "swiss-it",
+  "week": "2026-W53",
+  "days": 7,
+  "jobs": 213,
+  "withSalary": 106,
+  "salaryShare": 50,
+  "currency": "CHF",
+  "median": 98717.5,
+  "p25": 92612.5,
+  "p75": 105122.75,
+  "remoteShare": 0,
+  "topCompanies": [
+    [
+      "Rocken®",
+      38
+    ],
+    [
+      "yellowshark",
+      13
+    ],
+    [
+      "Consult & Pepper AG",
+      12
+    ],
+    [
+      "BKW Energie AG",
+      6
+    ],
+    [
+      "RUAG AG",
+      5
+    ]
+  ],
+  "topSkills": [
+    [
+      "Security",
+      15
+    ],
+    [
+      "Cloud",
+      13
+    ],
+    [
+      "Data",
+      12
+    ],
+    [
+      "DevOps",
+      11
+    ],
+    [
+      "Java",
+      9
+    ],
+    [
+      "ML / AI",
+      7
+    ]
+  ],
+  "topPaid": [
+    {
+      "title": "Head of Platform & Data (m/w/d)",
+      "company": "movemi AG",
+      "min": 130000,
+      "max": 170000,
+      "url": "https://www.jobs.ch/en/vacancies/detail/d2906638-a6d5-4d05-b16e-7650d408e7aa/"
+    },
+    {
+      "title": "ICT Architect Space C5I",
+      "company": "RUAG AG",
+      "min": 126000,
+      "max": 166000,
+      "url": "https://www.jobs.ch/en/vacancies/detail/9063060d-811e-4344-99ad-a2d4b132c8e8/"
+    },
+    {
+      "title": "Senior ICT Architect C5I",
+      "company": "RUAG AG",
+      "min": 126000,
+      "max": 166000,
+      "url": "https://www.jobs.ch/en/vacancies/detail/865d5d91-535f-48d9-80bd-0dfbddb91259/"
+    }
+  ]
+}
