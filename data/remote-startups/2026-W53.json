@@ -1,0 +1,84 @@
+{
+  "niche": "remote-startups",
+  "week": "2026-W53",
+  "days": 7,
+  "jobs": 16,
+  "withSalary": 16,
+  "salaryShare": 100,
+  "currency": "USD",
+  "median": 175000,
+  "p25": 119250,
+  "p75": 187500,
+  "remoteShare": 100,
+  "topCompanies": [
+    [
+      "USAI",
+      3
+    ],
+    [
+      "Boost My School",
+      3
+    ],
+    [
+      "Widewail",
+      2
+    ],
+    [
+      "Bitwarden",
+      1
+    ],
+    [
+      "Lawhive",
+      1
+    ]
+  ],
+  "topSkills": [
+    [
+      "Product",
+      6
+    ],
+    [
+      "ML / AI",
+      3
+    ],
+    [
+      "Data",
+      1
+    ],
+    [
+      "Frontend",
+      1
+    ],
+    [
+      "Full-stack",
+      1
+    ],
+    [
+      "Backend",
+      1
+    ]
+  ],
+  "topPaid": [
+    {
+      "title": "Senior Machine Learning Engineer, LLMs",
+      "company": "USAI",
+      "min": 195000,
+      "max": 255000,
+      "url": "https://wellfound.com/jobs/5314850-senior-machine-learning-engineer-llms"
+    },
+    {
+      "title": "Backend Engineer",
+      "company": "Astra",
+      "min": 125000,
+      "max": 230000,
+      "url": "https://wellfound.com/jobs/5435313-backend-engineer"
+    },
+    {
+      "title": "AI Product Manager",
+      "company": "USAI",
+      "min": 170000,
+      "max": 220000,
+      "url": "https://wellfound.com/jobs/5314963-ai-product-manager"
+    }
+  ]
+}
