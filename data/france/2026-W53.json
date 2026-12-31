@@ -1,0 +1,84 @@
+{
+  "niche": "france",
+  "week": "2026-W53",
+  "days": 7,
+  "jobs": 248,
+  "withSalary": 248,
+  "salaryShare": 100,
+  "currency": "EUR",
+  "median": 46000,
+  "p25": 40000,
+  "p75": 55000,
+  "remoteShare": 60,
+  "topCompanies": [
+    [
+      "Externatic",
+      18
+    ],
+    [
+      "Celad",
+      13
+    ],
+    [
+      "Silkhom",
+      11
+    ],
+    [
+      "Seyos",
+      11
+    ],
+    [
+      "asap.work",
+      8
+    ]
+  ],
+  "topSkills": [
+    [
+      "DevOps",
+      35
+    ],
+    [
+      "Java",
+      29
+    ],
+    [
+      "Data",
+      27
+    ],
+    [
+      "Full-stack",
+      24
+    ],
+    [
+      ".NET",
+      17
+    ],
+    [
+      "Python",
+      12
+    ]
+  ],
+  "topPaid": [
+    {
+      "title": "Chef de Projet Sécurité Opérationnelle H/F",
+      "company": "SYD Digital Care",
+      "min": 121000,
+      "max": 143000,
+      "url": "https://www.hellowork.com/fr-fr/emplois/86841532.html"
+    },
+    {
+      "title": "Ingénieur Sre - DevOps SQL Server H/F",
+      "company": "LOMEGARD",
+      "min": 114400,
+      "max": 140800,
+      "url": "https://www.hellowork.com/fr-fr/emplois/85934261.html"
+    },
+    {
+      "title": "Ingénieur DevOps AWS Confirmé - Éditeur de Solutions SaaS - Ouest Parisien H/F",
+      "company": "Easy Partner",
+      "min": 110000,
+      "max": 123200,
+      "url": "https://www.hellowork.com/fr-fr/emplois/86822353.html"
+    }
+  ]
+}
